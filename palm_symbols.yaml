@@ -1,0 +1,23 @@
+path: dataset
+train: images/train
+val: images/val
+
+nc: 15
+names:
+  [
+    "downward_lines",
+    "upward_lines",
+    "breaks",
+    "chains",
+    "crosses",
+    "dots",
+    "grilles",
+    "islands",
+    "squares",
+    "stars",
+    "tassels",
+    "transverse_lines",
+    "triangles",
+    "tridents",
+    "vertical_lines"
+  ]
